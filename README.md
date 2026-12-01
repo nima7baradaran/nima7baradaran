@@ -18,8 +18,7 @@ I'm a **PhD Candidate in Nanobiotechnology** with a strong focus on **Bioinforma
 - Open to freelance collaborations in transcriptomics and gene expression analysis
 
 ### 📬 Contact
-- Email: [ایمیل‌ات]
-- LinkedIn: [لینک لینکدین]
+- Email: [nimabaradaran17@gmail.com]
 
 ---
 
