@@ -1,25 +1,49 @@
-# Hi there 👋
+# Hi there, I'm Nima 👋
 
-I'm a **PhD Candidate in Nanobiotechnology** with a strong focus on **Bioinformatics** and **RNA-Seq data analysis**.
+**PhD Candidate in Nanobiotechnology** | Bioinformatics & RNA-Seq Specialist
 
-### 🔬 What I do
-- Bulk RNA-Seq analysis (Quality Control → Alignment → Quantification → Differential Expression)
-- Differential gene expression using **DESeq2** and **edgeR**
-- Pathway enrichment analysis (GO, KEGG)
-- Data visualization (Volcano, PCA, MA, Heatmap)
-- Reproducible bioinformatics workflows
-
-### 🛠️ Tech Stack
-`R` `Python` `DESeq2` `edgeR` `Seurat` `STAR` `HISAT2` `featureCounts` `clusterProfiler` `Linux` `Git`
-
-### 📌 Currently
-- Working on RNA-Seq analysis pipelines
-- Building clean and reproducible bioinformatics projects
-- Open to freelance collaborations in transcriptomics and gene expression analysis
-
-### 📬 Contact
-- Email: [nimabaradaran17@gmail.com]
+I help researchers turn raw sequencing data into clear, reproducible, and publication-ready results.
 
 ---
 
-⭐️ From Iran | Open to remote opportunities
+### 🔬 What I Do
+
+- End-to-end **Bulk RNA-Seq** analysis pipelines
+- Differential Gene Expression analysis (**DESeq2**, **edgeR**)
+- Quality Control, Alignment, Quantification & Normalization
+- Pathway Enrichment Analysis (GO, KEGG, Reactome)
+- High-quality data visualization (Volcano, PCA, MA, Heatmap)
+- Building clean and reproducible bioinformatics workflows
+
+---
+
+### 🛠️ Tech Stack
+
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![DESeq2](https://img.shields.io/badge/DESeq2-Bioconductor-green?style=for-the-badge)
+![edgeR](https://img.shields.io/badge/edgeR-Bioconductor-green?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Tools & Skills:**  
+`STAR` `HISAT2` `Salmon` `featureCounts` `Seurat` `clusterProfiler` `ggplot2` `pheatmap` `EnhancedVolcano`
+
+---
+
+### 📌 Currently
+
+- Developing clean RNA-Seq analysis pipelines
+- Building a portfolio of reproducible bioinformatics projects
+- Open to freelance collaborations in transcriptomics and gene expression analysis
+
+---
+
+### 📬 Connect with Me
+
+- 📧 Email: [nimabaradaran17@gmail.com](mailto:nimabaradaran17@gmail.com)
+- 🌐 Open to remote opportunities
+
+---
+
+⭐ From Iran | Passionate about turning biological data into insights
