@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**nima7baradaran/nima7baradaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **PhD Candidate in Nanobiotechnology** with a strong focus on **Bioinformatics** and **RNA-Seq data analysis**.
 
-Here are some ideas to get you started:
+### 🔬 What I do
+- Bulk RNA-Seq analysis (Quality Control → Alignment → Quantification → Differential Expression)
+- Differential gene expression using **DESeq2** and **edgeR**
+- Pathway enrichment analysis (GO, KEGG)
+- Data visualization (Volcano, PCA, MA, Heatmap)
+- Reproducible bioinformatics workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+`R` `Python` `DESeq2` `edgeR` `Seurat` `STAR` `HISAT2` `featureCounts` `clusterProfiler` `Linux` `Git`
+
+### 📌 Currently
+- Working on RNA-Seq analysis pipelines
+- Building clean and reproducible bioinformatics projects
+- Open to freelance collaborations in transcriptomics and gene expression analysis
+
+### 📬 Contact
+- Email: [ایمیل‌ات]
+- LinkedIn: [لینک لینکدین]
+
+---
+
+⭐️ From Iran | Open to remote opportunities
